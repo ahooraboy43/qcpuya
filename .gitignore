@@ -1,0 +1,4 @@
+config.json
+attachments/
+__pycache__/
+*.py[cod]
